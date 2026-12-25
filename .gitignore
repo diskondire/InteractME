@@ -1,0 +1,13 @@
+# Local configuration, logs and generated output
+.env
+.env.*
+*.log
+*.tmp
+__pycache__/
+.venv/
+.vscode/
+.idea/
+/dist/
+/build/
+/local/
+*.zip
